@@ -1,0 +1,27 @@
+# Build artifacts
+Debug/
+*/Debug/
+
+# Object files
+*.o
+*.su
+*.elf
+*.map
+*.list
+
+# IDE settings
+.settings/
+.claude/
+
+# Logs
+*.log
+
+# macOS
+.DS_Store
+
+# LaTeX build artifacts
+*.aux
+*.fdb_latexmk
+*.fls
+*.out
+*.toc
